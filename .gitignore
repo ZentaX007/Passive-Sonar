@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# Audio assets - avoid committing large binaries
+*.wav
+*.mp3
+*.flac
+*.ogg
+*_clean.wav
+data/
+
+# Explicit audio files to ignore
+data1.wav
+data2.wav
+input.wav
+water_sound.mp3
+Free Whale Sound Effects Download.mp3
+data1_clean.wav
+data2_clean.wav
